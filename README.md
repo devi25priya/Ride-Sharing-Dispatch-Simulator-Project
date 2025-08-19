@@ -8,13 +8,13 @@ The project demonstrates the use of queues and priority queues in managing real-
 
 ## Key features:
 
-Assigns drivers to riders dynamically.
+- Assigns drivers to riders dynamically.
 
-Ensures nearest drivers are matched first.
+- Ensures nearest drivers are matched first.
 
-Takes driver ratings into account when resolving conflicts.
+- Takes driver ratings into account when resolving conflicts.
 
-Maintains a ride history for tracking past trips.
+- Maintains a ride history for tracking past trips.
 
 
 
@@ -22,13 +22,13 @@ Maintains a ride history for tracking past trips.
 
 ## ✅ Advantages
 
-Efficient Dispatching: Matches the most suitable driver quickly.
+- Efficient Dispatching: Matches the most suitable driver quickly.
 
-Fair Assignment: Considers both distance and ratings.
+- Fair Assignment: Considers both distance and ratings.
 
-Scalable Model: Can be extended for surge pricing, cancellation handling, etc.
+- Scalable Model: Can be extended for surge pricing, cancellation handling, etc.
 
-Educational Value: Helps students understand how queues and priority queues work in real-world applications.
+- Educational Value: Helps students understand how queues and priority queues work in real-world applications.
 
 
 
@@ -36,11 +36,11 @@ Educational Value: Helps students understand how queues and priority queues work
 
 ## 🗂️ Data Structures Used
 
-Queue → To manage incoming rider requests.
+~ Queue → To manage incoming rider requests.
 
-Priority Queue (Heap) → To assign drivers by priority (nearest distance, then highest rating).
+~ Priority Queue (Heap) → To assign drivers by priority (nearest distance, then highest rating).
 
-List / Vector → To store ride history and maintain driver/rider records.
+~ List / Vector → To store ride history and maintain driver/rider records.
 
 
 
@@ -48,13 +48,13 @@ List / Vector → To store ride history and maintain driver/rider records.
 
 ## 🎯 Usefulness
 
-Provides a real-world analogy to understand advanced data structures.
+- Provides a real-world analogy to understand advanced data structures.
 
-Can be expanded into a more complex simulation (payment, surge pricing, wait times).
+- Can be expanded into a more complex simulation (payment, surge pricing, wait times).
 
-Useful for Data Structures & Algorithms (DSA) practice.
+- Useful for Data Structures & Algorithms (DSA) practice.
 
-Demonstrates simulation of real-life systems using C++/Java/Python.
+- Demonstrates simulation of real-life systems using C++/Java/Python.
 
 
 
@@ -69,14 +69,14 @@ It bridges the gap between theory (queues, heaps) and practical use cases (dispa
 
 ---
 
-## 🔹 Sample Output (when you run it)
+## 🔹Sample Output (when you run it)
 
-📥 Rider Alice added to queue
-📥 Rider Bob added to queue
-✅ Assigned Driver John to Rider Alice
-✅ Assigned Driver Raj to Rider Bob
+- 📥 Rider Alice added to queue
+- 📥 Rider Bob added to queue
+- ✅ Assigned Driver John to Rider Alice
+- ✅ Assigned Driver Raj to Rider Bob
 
-📜 Ride History:
+## 📜 Ride History:
 Driver John -> Rider Alice at Tue Aug 19 14:15:22 2025
 Driver Raj -> Rider Bob at Tue Aug 19 14:15:22 2025
 
