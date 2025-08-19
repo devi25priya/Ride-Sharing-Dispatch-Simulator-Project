@@ -1,12 +1,12 @@
-#🚖 Ride-Sharing Dispatch Simulator
+# 🚖 Ride-Sharing Dispatch Simulator
 
 
-##📌 Overview
+## 📌 Overview
 
 The Ride-Sharing Dispatch Simulator is a simplified system that assigns drivers to riders based on distance and driver ratings.
 The project demonstrates the use of queues and priority queues in managing real-world ride-sharing scenarios, similar to applications like Uber or Ola.
 
-##Key features:
+## Key features:
 
 Assigns drivers to riders dynamically.
 
@@ -20,7 +20,7 @@ Maintains a ride history for tracking past trips.
 
 ---
 
-##✅ Advantages
+## ✅ Advantages
 
 Efficient Dispatching: Matches the most suitable driver quickly.
 
@@ -34,7 +34,7 @@ Educational Value: Helps students understand how queues and priority queues work
 
 ---
 
-##🗂️ Data Structures Used
+## 🗂️ Data Structures Used
 
 Queue → To manage incoming rider requests.
 
@@ -46,7 +46,7 @@ List / Vector → To store ride history and maintain driver/rider records.
 
 ---
 
-##🎯 Usefulness
+## 🎯 Usefulness
 
 Provides a real-world analogy to understand advanced data structures.
 
@@ -60,7 +60,7 @@ Demonstrates simulation of real-life systems using C++/Java/Python.
 
 ---
 
-##🛠️ Why We Use This Project
+## 🛠️ Why We Use This Project
 
 Ride-sharing is a common real-world problem where optimal assignment is critical.
 This simulator shows how data structures can be applied to solve it efficiently.
@@ -69,7 +69,7 @@ It bridges the gap between theory (queues, heaps) and practical use cases (dispa
 
 ---
 
-##🔹 Sample Output (when you run it)
+## 🔹 Sample Output (when you run it)
 
 📥 Rider Alice added to queue
 📥 Rider Bob added to queue
