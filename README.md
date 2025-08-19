@@ -71,10 +71,13 @@ It bridges the gap between theory (queues, heaps) and practical use cases (dispa
 
 ## 🔹Sample Output (when you run it)
 
-- 📥 Rider Alice added to queue
-- 📥 Rider Bob added to queue
-- ✅ Assigned Driver John to Rider Alice
-- ✅ Assigned Driver Raj to Rider Bob
+###### 📥 Rider Alice added to queue
+###### 📥 Rider Bob added to queue
+###### ✅ Assigned Driver John to Rider Alice
+###### ✅ Assigned Driver Raj to Rider Bob
+
+
+---
 
 ## 📜 Ride History:
 Driver John -> Rider Alice at Tue Aug 19 14:15:22 2025
